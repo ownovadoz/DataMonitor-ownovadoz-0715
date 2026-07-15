@@ -1,0 +1,11 @@
+.vs/
+*.vcxproj.user
+Debug/
+Release/
+x64/
+Win32/
+*.obj
+*.ilk
+*.pdb
+*.exe
+data.json
